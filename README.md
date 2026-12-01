@@ -1,5 +1,3 @@
-<p align="right"><a href="https://www.upwork.com/freelancers/~0131b70c822dd1460d?mp_source=share"><img src="https://img.shields.io/badge/HIRE_ME_ON_UPWORK-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork" /></a></p>
-
 <p align="center"><img src="https://raw.githubusercontent.com/usamaawol/usamaawol/main/github-banner.png" alt="Usama Awol — Full-Stack Developer" width="100%" /></p>
 
 <h1 align="center">Usama Awol</h1>
